@@ -1,6 +1,6 @@
 === Guides
 * link:Home[Getting Started]
 * link:Installation[Installation]
-** link:Prerequisites[Installation]
+** link:Prerequisites[Prerequisites]
 * link:Development[Development] 
 
