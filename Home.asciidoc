@@ -29,6 +29,7 @@ npm install -g grunt-cli
 ----
 
 === Install Grunt's modules and application's dependencies
+. Check if you have [all necessary tools] already installed.
 . Open a command prompt and go to the application templates's root directory.
 . Install modules needed by Grunt (as configured in +package.json+):
 ----
