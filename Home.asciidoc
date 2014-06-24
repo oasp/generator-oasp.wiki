@@ -6,13 +6,6 @@ The oasp4js application template defines a structure, provides tools supporting 
 
 To get the oasp4js application template just clone https://github.com/oasp/oasp4js-app-template[this GitHub repository].
 
-==== Grunt's command line interface (CLI)
-
-http://gruntjs.com/[Grunt] is a task-runner which needs a command line interface. It can be installed like this:
-----
-npm install -g grunt-cli 
-----
-
 === Install Grunt's modules and application's dependencies
 . Check if you have https://github.com/oasp/oasp4js-app-template/wiki/Prerequisites[all necessary tools] already installed.
 . Open a command prompt and go to the application templates's root directory.
