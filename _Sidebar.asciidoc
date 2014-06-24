@@ -1,6 +1,7 @@
 === Guides
 * link:Home[Getting Started]
-* link:Installation[Getting Started]
+* link:Installation[Installation]
+** link:Prerequisites[Installation]
 
 === Coding
 
