@@ -2,5 +2,6 @@
 * link:Home[Getting Started]
 * link:Installation[Installation]
 ** link:Prerequisites[Prerequisites]
+* link:Structure[Structure]  
 * link:Development[Development] 
 
