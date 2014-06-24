@@ -1,4 +1,4 @@
-=== Installing Grunt's modules and Bower components (application’s dependencies).
+=== Installing Grunt's modules and Bower components.
 . Check if you have https://github.com/oasp/oasp4js-app-template/wiki/Prerequisites[all necessary tools] already installed.
 . Open a command prompt and go to the application's root directory.
 . Install modules needed by Grunt (as configured in +package.json+):
