@@ -1,2 +1,9 @@
-Install
-====
+. Check if you have https://github.com/oasp/oasp4js-app-template/wiki/Prerequisites[all necessary tools] already installed.
+. Open a command prompt and go to the application templates's root directory.
+. Install modules needed by Grunt (as configured in +package.json+):
+----
+npm install
+----
+The above command runs +bower install+ eventually which installs application's dependencies (in +app/bower_components+ as configured in +.bowerrc+).
+
+
