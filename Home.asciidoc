@@ -4,7 +4,7 @@ The oasp4js application template defines a structure, provides tools supporting 
 
 === How to get it?
 
-To get the oasp4js application template just clone https://github.com/oasp/oasp4js[this GitHub repository].
+To get the oasp4js application template just clone https://github.com/oasp/oasp4js-app-template[this GitHub repository].
 
 === Prerequisites
 
