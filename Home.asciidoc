@@ -1,0 +1,37 @@
+== Application Template
+
+The oasp4js application template defines a structure, provides tools supporting developers and integrates best-in-class framework and libraries.
+
+=== How to get it?
+
+To get the oasp4js application template just clone https://github.com/oasp/oasp4js[this GitHub repository].
+
+=== Prerequisites
+
+In order to use the application template a few tools have to be installed.
+
+==== Node.js
+
+Most of the tools need the Node.js platform. http://nodejs.org/[Here] you can find how to install it.
+
+==== Bower
+
+http://bower.io/[Bower] is a front-end package manager. It can be installed like this:
+----
+npm install -g bower
+----
+
+==== Grunt's command line interface (CLI)
+
+http://gruntjs.com/[Grunt] is a task-runner which needs a command line interface. It can be installed like this:
+----
+npm install -g grunt-cli 
+----
+
+=== Install Grunt's modules and application's dependencies
+. Open a command prompt and go to the application templates's root directory.
+. Install modules needed by Grunt (as configured in +package.json+):
+----
+npm install
+----
+The above command runs +bower install+ eventually which installs application's dependencies (in +app/bower_components+ as configured in +.bowerrc+).
