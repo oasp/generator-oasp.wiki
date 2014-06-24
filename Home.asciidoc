@@ -2,11 +2,10 @@
 
 The oasp4js application template defines a structure, provides tools supporting developers and integrates best-in-class framework and libraries.
 
-=== How to get it?
+=== Getting started
 
-To get the oasp4js application template just clone https://github.com/oasp/oasp4js-app-template[this GitHub repository].
-
-=== Install Grunt's modules and application's dependencies
+. Clone https://github.com/oasp/oasp4js-app-template[this GitHub repository].
+. Install http://gruntjs.com/[Grunt]'s modules and application's dependencies (http://bower.io/[Bower] components)
 . Check if you have https://github.com/oasp/oasp4js-app-template/wiki/Prerequisites[all necessary tools] already installed.
 . Open a command prompt and go to the application templates's root directory.
 . Install modules needed by Grunt (as configured in +package.json+):
