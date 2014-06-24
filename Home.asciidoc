@@ -1,6 +1,6 @@
 == Application Template
 
-The oasp4js application template defines link:Structure[a structure], provides link:Development[tools supporting developers] and integrates [best-in-class framework and libraries].
+The oasp4js application template defines link:Structure[a structure], provides link:Development[tools supporting developers] and integrates link:Frameworks[best-in-class framework and libraries].
 
 === Getting started
 
