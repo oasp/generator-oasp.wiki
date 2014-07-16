@@ -1,3 +1,7 @@
 === Development
 
-==== Environment 
+==== Environment
+We recommend to use http://www.jetbrains.com/idea/[IntelliJ IDEA] or http://www.jetbrains.com/webstorm/[Webstorm] to develop JS platform.
+
+====== IntelliJ IDEA Configuration
+
