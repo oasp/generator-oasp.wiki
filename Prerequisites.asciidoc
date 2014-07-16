@@ -1,6 +1,6 @@
 === Prerequisites
 
-=== GIT
+==== GIT
 Make sure that GIT is installed in your Path, otherwise Bower scripts will not run.
 
 In order to use the application template a few tools have to be installed.
