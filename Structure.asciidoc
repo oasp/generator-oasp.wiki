@@ -1,29 +1,27 @@
-== Application Structure (work-in-progress)
+= Application Structure (work-in-progress)
 
 
-.app Directory structure
-[width="100%",cols="3<",frame="topbot",options="header,footer"]
-|=======
-|Directory        |Description                |Details/Links
+== app Directory structure
 
-|+bower +
-_components+ |Bower components          
-|automatically installed bower_components +
-*OP:MMA: do we want to keep them in the app dir?*
+=== +bower+ Bower components
 
-|css              |CSS stylesheets            
-|*OP:MMA: Less is recommended?*
+contains automatically installed bower_components +
+OP:MMA: do we want to keep them in the app dir?
 
-|+html+            |HTML view templates        
-|General rules:
+=== +css+ CSS stylesheets
 
-- Main content goes in +main+ subdir +
-- One subdirectory per business module, e.g. +table-mgmt, order-mgmt+ +
-- Angular-cached content goes into cached subdir (+main/cached/sign-in.html+)
+OP:MMA: Less is recommended?
+
+=== +html+ HTML view templates        
+
+General rules:
+
+* Main content goes in +main+ subdir +
+* One subdirectory per business module, e.g. +table-mgmt, order-mgmt+ +
+* Angular-cached content goes into cached subdir (+main/cached/sign-in.html+)
   see https://docs.angularjs.org/api/ng/service/$templateCache[angular $templateCache]
 
-|+i18n+              |Localization files 
-|
+=== +i18n+ Localization files 
 
 Naming convention: +
 +locale-<lang>.json+
@@ -36,19 +34,18 @@ Example: +
     } 
 }+
 
-|+img+              |Images
-|
-*OP:MMA: img referencing conventions / css where possible?* +
-*OP:MMA: preferred format PNG?*
+=== +img+ Images
 
-|+js+              |Javascript source code
-|
+OP:MMA: img referencing conventions / css where possible?* 
+OP:MMA: preferred format PNG?
+
+=== +js+ Javascript source code
+
 General rules: +
-- top-level structure should reflect the +html+ section +
+* top-level structure should reflect the +html+ section +
   (i.e. one subdirectory per business module, e.g. +table-mgmt, order-mgmt+) +
-- the main angular module goes in +main/main.js+ *OP:MMA:mock conventions?* + 
-- controllers for each module go in subdirectories of the respective business modules +
+* the main angular module goes in +main/main.js+ *OP:MMA:mock conventions?* + 
+* controllers for each module go in subdirectories of the respective business modules +
   e.g. +js/table-mgmt/controllers+ +
-- *OP:MMA:general rules concerning splitting controllers?* +
+* *OP:MMA:general rules concerning splitting controllers?* +
 
-|=======
