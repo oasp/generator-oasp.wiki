@@ -1,22 +1,38 @@
 == Application Structure (work-in-progress)
 
+
 .app Directory structure
-[width="100%",cols="m,2*<",frame="topbot",options="header,footer"]
+[width="100%",cols="literal,literal,asciidoc",frame="topbot",options="header,footer"]
 |=======
 |Directory        |Description                |Details/Links
 
-|bower_components |Bower components           |
+|bower_components |Bower components          
+|
 
-|css              |CSS stylesheets            |OP: Less is recommended?
+|css              |CSS stylesheets            
+|OP: Less is recommended?
 
-|html             |HTML view templates        |
-'''
-General rules:
+|html             |HTML view templates        
+|General rules:
 
-- Main content goes in +main+ subdir
-- One subdirectory per business module, e.g. +table-mgmt, order-mgmt+
+- Main content goes in +main+ subdir +
+- One subdirectory per business module, e.g. +table-mgmt, order-mgmt+ +
 - Angular-cached content goes into cached subdir (+main/cached/sign-in.html+)
+  see https://docs.angularjs.org/api/ng/service/$templateCache[angular $templateCache]
 
-'''
+|i18n              |Localization files 
+|
+
+Naming convention: +
++locale-<lang>.json+
+
+Example: +
++{
+    "OASP": { 
+        "LOGGED_IN_AS": "Logged in as", 
+        "LANGUAGE": "Language" 
+    } 
+}+
+
 
 |=======
