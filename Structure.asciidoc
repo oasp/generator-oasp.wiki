@@ -6,7 +6,8 @@
 |=======
 |Directory        |Description                |Details/Links
 
-|bower_components |Bower components          
+|bower +
+_components |Bower components          
 |
 
 |css              |CSS stylesheets            
