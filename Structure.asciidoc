@@ -1,4 +1,4 @@
-== Application Structure
+== Application Structure (work-in-progress)
 
 .app Directory structure
 [width="100%",cols="m,2*<",frame="topbot",options="header,footer"]
