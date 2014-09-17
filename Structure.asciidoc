@@ -44,12 +44,18 @@ OP:MMA: preferred format PNG?
 
 Javascript source code (e.g. controllers, services) goes here.
 
+* main angular module goes in +js/app.js+ +
 * top-level structure should reflect the +html+ section +
   (i.e. one subdirectory per business module, e.g. +table-mgmt, order-mgmt+) +
 * the main angular module goes in +main/main.js+ OP:MMA:mock conventions?* 
 * controllers and services for each module go in subdirectories of the respective business modules +
   e.g. +js/table-mgmt/controllers+ +
   e.g. +js/table-mgmt/services+ +
-  
+* one controller per source file
+* one service per source file  
+
 * OP:MMA:general rules concerning splitting controllers? +
 
+=== +index.html+ main index html file
+
+OP:MMA: should index.html not be in +html/index.html+ ? +
