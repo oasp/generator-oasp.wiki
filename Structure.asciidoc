@@ -1,1 +1,22 @@
 == Application Structure
+
+.app Directory structure
+[width="100%",cols="m,2*<",frame="topbot",options="header,footer"]
+|=======
+|Directory        |Description                |Details/Links
+
+|bower_components |Bower components           |
+
+|css              |CSS stylesheets            |OP: Less is recommended?
+
+|html             |HTML view templates        |
+'''
+General rules:
+
+- Main content goes in +main+ subdir
+- One subdirectory per business module, e.g. +table-mgmt, order-mgmt+
+- Angular-cached content goes into cached subdir (+main/cached/sign-in.html+)
+
+'''
+
+|=======
