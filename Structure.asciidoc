@@ -3,7 +3,7 @@
 
 == app Directory structure
 
-=== +bower+ Bower components
+=== +bower_components+ Bower components
 
 contains automatically installed bower_components +
 OP:MMA: do we want to keep them in the app dir?
@@ -41,11 +41,14 @@ OP:MMA: preferred format PNG?
 
 === +js+ Javascript source code
 
-General rules: +
+Javascript source code (e.g. controllers, services) goes here.
+
 * top-level structure should reflect the +html+ section +
   (i.e. one subdirectory per business module, e.g. +table-mgmt, order-mgmt+) +
-* the main angular module goes in +main/main.js+ *OP:MMA:mock conventions?* + 
-* controllers for each module go in subdirectories of the respective business modules +
+* the main angular module goes in +main/main.js+ OP:MMA:mock conventions?* 
+* controllers and services for each module go in subdirectories of the respective business modules +
   e.g. +js/table-mgmt/controllers+ +
-* *OP:MMA:general rules concerning splitting controllers?* +
+  e.g. +js/table-mgmt/services+ +
+  
+* OP:MMA:general rules concerning splitting controllers? +
 
