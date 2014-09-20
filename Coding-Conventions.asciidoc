@@ -2,7 +2,7 @@
 
 toc::[]
 = Coding Conventions
-
+This page describe codding standards and naming convention which are used in OASP4js project.  
 
 == Coding standards
 To improve quiality of OASP4js project following code convention are applied:
