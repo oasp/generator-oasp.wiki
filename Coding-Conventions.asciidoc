@@ -28,11 +28,13 @@ On OASP4JS continuous integration machine  there is a Sonar Instance configured 
 
 We adopted the rule that in OASP4js repository there should not be any code which has Critical or Blocker Sonar warning. 
 
-*TODO!!!??* tak założyłem 
+*TODO!!! regułe trochę wymyśliłem, daj znać czy może tak zostać
 
 *TODO!!!??* możemy podlinkować http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6??
 jak nie to moge te reguły tu przekleić...
 
 
 == Project Structure
-
+== Test Class
+== Documentation
+Code documentation in OASP4js should be written using http://usejsdoc.org/[JSDoc] format. Every file in OASP4js project should contains at least basic description of code functionality . Every change in the code which affect functionality description should implies updating code documentation. Situation when code documentation is outdated is unacceptable. 
