@@ -2,7 +2,7 @@
 
 toc::[]
 = Coding Conventions
-This page describe codding standards and naming convention which are used in OASP4js project.  
+This page contains codding standards and naming convention and project structure which are used in OASP4js project. Additionally tools which helps in keeping code quality are described in later section of this page.
 
 == Coding standards
 To improve quiality of OASP4js project following code convention are applied:
@@ -11,6 +11,11 @@ To improve quiality of OASP4js project following code convention are applied:
 
 * https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml[Code Conventions for the JavaScript 
 Programming Language]
+
+== Project Structure
+== Test Class
+== Documentation
+Code documentation in OASP4js should be written using http://usejsdoc.org/[JSDoc] format. Every file in OASP4js project should contains at least basic description of code functionality . Every change in the code which affect functionality description should implies updating code documentation. Situation when code documentation is outdated is unacceptable. 
 
 == Tools
 * http://www.jslint.com/[JSLint]
@@ -28,13 +33,7 @@ On OASP4JS continuous integration machine  there is a Sonar Instance configured 
 
 We adopted the rule that in OASP4js repository there should not be any code which has Critical or Blocker Sonar warning. 
 
-*TODO!!! regułe trochę wymyśliłem, daj znać czy może tak zostać
+*TODO!!!* regułe wymyśliłem, daj znać czy może tak zostać
 
 *TODO!!!??* możemy podlinkować http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6??
 jak nie to moge te reguły tu przekleić...
-
-
-== Project Structure
-== Test Class
-== Documentation
-Code documentation in OASP4js should be written using http://usejsdoc.org/[JSDoc] format. Every file in OASP4js project should contains at least basic description of code functionality . Every change in the code which affect functionality description should implies updating code documentation. Situation when code documentation is outdated is unacceptable. 
