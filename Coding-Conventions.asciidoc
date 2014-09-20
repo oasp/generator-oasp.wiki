@@ -27,6 +27,7 @@ On OASP4JS continuous integration machine  there is a Sonar Instance configured 
 ** Blocker
 
 We adopted the rule that in OASP4js repository there should not be any code which has Critical or Blocker Sonar warning. 
+
 *TODO!!!??* tak założyłem 
 
 *TODO!!!??* możemy podlinkować http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6??
