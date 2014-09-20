@@ -3,3 +3,35 @@
 toc::[]
 = Coding Conventions
 
+
+== Coding standards
+To improve quiality of OASP4js project following code convention are applied:
+
+* https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml[Google JavaScript Style Guide]
+
+* https://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml[Code Conventions for the JavaScript 
+Programming Language]
+
+== Tools
+* http://www.jslint.com/[JSLint]
++
+Tool is configured in OASP4js grunt tasks so developer gets immediately feedback during development process. For some JavaScript developers rules created by Douglas Crockford seems to be too strict, but those rules help in keeping quality and readabilityof  OASPjs code at high level.
+* http://www.sonarqube.org/[SonarQube]
++
+On OASP4JS continuous integration machine  there is a Sonar Instance configured which analyzes repository with  of OASP4js code. There are 68 quality rules divided into 5 Severity category. 
+
+** Info
+** Minor
+** Major
+** Critical
+** Blocker
+
+We adopted the rule that in OASP4js repository there should not be any code which has Critical or Blocker Sonar warning. 
+*TODO!!!??* tak założyłem 
+
+*TODO!!!??* możemy podlinkować http://oasp-ci.cloudapp.net/sonarqube/rules_configuration/index/6??
+jak nie to moge te reguły tu przekleić...
+
+
+== Project Structure
+
