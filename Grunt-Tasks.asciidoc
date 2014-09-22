@@ -1,17 +1,16 @@
 === Grunt Tasks
 
-http://gruntjs.com/[Grunt] (a javascript task runner) is a client-side automation tool.
-
-The following top-level grunt tasks have been configured as a foundation of the client-side build system.
+The following top-level grunt tasks have been configured as a foundation of the client-side development.
+More information on Grunt (the javascript task runner) http://gruntjs.com/[Here].
 
 === serve vs serve.dist
 
 The tasks serve and serve.dist build and start the client application. 
-The differentiate between development and production mode (configurable via config.json).
+They differentiate between development and production mode (configurable via config.json).
 
-TODO:MMA: convention: split config.json into dev and dist sections (config.dev.xyz, config.dist.xyz)?
+*TODO:MMA: convention: split config.json into dev and dist sections (config.dev.xyz, config.dist.xyz)?
 TODO:MMA: duplication in the serve/serve.dist tasks..
-TODO:MMA: hardcoded app name in Gruntfile.js (and in config.json)..
+TODO:MMA: hardcoded app name in Gruntfile.js (and in config.json)..*
 
 ==== serve
 
@@ -37,7 +36,4 @@ Detailed description
 ** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
 * connect:dist *TODO*
 
-
-
-
-TODO:JKA:other tasks.. 
+*TODO:JKA:other tasks..*
