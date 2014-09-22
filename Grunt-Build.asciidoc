@@ -1,0 +1,41 @@
+=== Grunt build tasks
+
+==== build:develop
+
+`build:develop` performs a development build: cleans targets, moves & converts project resources (js, html, less/css) and injects bower components.
+
+Works the .tmp directory.
+
+Detailed description:
+
+* clean:develop - performs a clean
+* sprite - create css sprites
+* less:develop - copies the css
+* html2js
+* wiredep - injects bower components
+* copy:develop - copies resources (like html/, i18n/, img/)
+
+==== build:dist
+
+`build:dist` performs a distribution build: in addition to development tasks it also:
+
+* annotates angular injections, 
+* optimizes scripts and stylesheets,
+* compresses css
+* works in app/ directory.
+
+Detailed description:
+
+* clean:dist - performs a clean
+* sprite - create css sprites
+* less:dist - compresses and copies css
+* html2js
+* wiredep - injects bower components
+* useminPrepare - prepares stylesheet and script references for optimization
+* concat - concatenates files
+* ngAnnotate - annotates angular injections (see https://www.npmjs.org/package/grunt-ng-annotate[grunt-ng-annotate])
+* copy:dist - copies resources (like html/, i18n/, img/)
+* uglify - minifies files
+* usemin - optimizes stylesheets and scripts
+
+
