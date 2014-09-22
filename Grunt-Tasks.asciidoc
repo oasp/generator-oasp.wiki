@@ -1,0 +1,43 @@
+=== Grunt Tasks
+
+http://gruntjs.com/[Grunt] (a javascript task runner) is a client-side automation tool.
+
+The following top-level grunt tasks have been configured as a foundation of the client-side build system.
+
+=== serve vs serve.dist
+
+The tasks serve and serve.dist build and start the client application. 
+The differentiate between development and production mode (configurable via config.json).
+
+TODO:MMA: convention: split config.json into dev and dist sections (config.dev.xyz, config.dist.xyz)?
+TODO:MMA: duplication in the serve/serve.dist tasks..
+TODO:MMA: hardcoded app name in Gruntfile.js (and in config.json)..
+
+==== serve
+
+`serve` builds and starts the development server with livereload:
+
+Detailed description
+
+* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
+* configureProxies:server - configures the http proxy
+** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
+** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
+* connect:develop
+* watch - turns resource livereload on (html and css)
+
+==== serve.dist
+
+`serve.dist` builds and starts the production server:
+
+Detailed description
+
+* build:dist - builds the deployment version (in the app directory, with HTTP caching on)
+* configureProxies:server - configures the http proxy
+** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
+* connect:dist
+
+
+
+
+TODO:JKA:other tasks.. 
