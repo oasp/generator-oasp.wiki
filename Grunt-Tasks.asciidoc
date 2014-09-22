@@ -4,5 +4,6 @@ The following top-level grunt tasks have been configured as a foundation of the 
 More information on Grunt (the javascript task runner) http://gruntjs.com/[Here].
 
 * link:Grunt-Serve[serve, serve:dist]
+* link:Grunt-Build[build:develop, build:dist]
 * link:Grunt-Other[Other tasks]
 
