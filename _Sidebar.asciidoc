@@ -1,8 +1,6 @@
 === Guides
 * link:Home[Getting Started]
 * link:Installation[Installation]
-* Prerequisites
-** link:Prerequisites[Prerequisites]
 ** link:Node Dependencies[Node Dependencies]
 * link:Structure[Structure]  
 * link:Development[Development] 
