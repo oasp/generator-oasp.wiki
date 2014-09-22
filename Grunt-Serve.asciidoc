@@ -1,7 +1,4 @@
-=== serve vs serve.dist
-
-The tasks serve and serve.dist build and start the client application. 
-They differentiate between development and production mode (configurable via config.json).
+=== Grunt serve tasks
 
 *TODO:MMA: convention: split config.json into dev and dist sections (config.dev.xyz, config.dist.xyz)?
 TODO:MMA: duplication in the serve/serve.dist tasks..
