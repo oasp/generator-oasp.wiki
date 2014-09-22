@@ -1,5 +1,11 @@
 === Node Dependencies
 
+==== Prerequisites: Git
+Make sure that http://git-scm.com[Git] is installed in your Path, otherwise Bower scripts will not run. You can check whenever Git is installed like this
+----
+git --version
+----
+
 In order to use the application template the following Node modules have to be installed.
 
 ==== Node.js
