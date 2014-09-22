@@ -3,6 +3,6 @@
 The following top-level grunt tasks have been configured as a foundation of the client-side development.
 More information on Grunt (the javascript task runner) http://gruntjs.com/[Here].
 
-* Grunt-Serve[serve, serve:dist]
-* Grunt-Other[Other tasks]
+* link:Grunt-Serve[serve, serve:dist]
+* link:Grunt-Other[Other tasks]
 
