@@ -1,6 +1,7 @@
 === Node Dependencies
 
 In order to use the application template the following Node modules have to be installed.
+
 ==== Node.js
 
 Most of the tools need the Node.js platform. http://nodejs.org/[Here] you can find how to install it.
