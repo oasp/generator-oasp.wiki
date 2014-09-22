@@ -1,19 +1,19 @@
-= Application Structure (work-in-progress)
+== Application Structure
 
 TODO: screenshot
 
-== app Directory structure
+=== app Directory structure
 
-=== +bower_components+ Bower components
+==== +bower_components+ Bower components
 
 contains automatically installed bower_components +
 OP:MMA: do we want to keep them in the app dir?
 
-=== +css+ CSS stylesheets
+==== +css+ CSS stylesheets
 
 OP:MMA: Less is recommended?
 
-=== +html+ HTML view templates        
+==== +html+ HTML view templates        
 
 General rules:
 
@@ -22,7 +22,7 @@ General rules:
 * Angular-cached content goes into cached subdir (+main/cached/sign-in.html+)
   see https://docs.angularjs.org/api/ng/service/$templateCache[angular $templateCache]
 
-=== +i18n+ Localization files 
+==== +i18n+ Localization files 
 
 Naming convention: +
 +locale-<lang>.json+
@@ -35,12 +35,12 @@ Example: +
     } 
 }+
 
-=== +img+ Images
+==== +img+ Images
 
 OP:MMA: img referencing conventions / css where possible?* 
 OP:MMA: preferred format PNG?
 
-=== +js+ Javascript source code
+==== +js+ Javascript source code
 
 Javascript source code (e.g. controllers, services) goes here.
 
@@ -56,6 +56,6 @@ Javascript source code (e.g. controllers, services) goes here.
 
 * OP:MMA:general rules concerning splitting controllers? +
 
-=== +index.html+ main index html file
+==== +index.html+ main index html file
 
 OP:MMA: should index.html not be in +html/index.html+ ? +
