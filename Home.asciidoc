@@ -1,13 +1,15 @@
 == Application Template
 
-The oasp4js application template defines link:Structure[a structure], provides link:Development[tools supporting developers] and integrates link:Frameworks[best-in-class framework and libraries].
+The oasp4js application template:
+
+* defines an link:Structure[application structure], 
+* provides tools supporting developers, including
+** link:Grunt-Tasks[grunt tasks] for build & test automation 
+* integrates link:Frameworks[best-in-class framework and libraries].
 
 === Getting started
 
 . Clone https://github.com/oasp/oasp4js-app-template[this GitHub repository].
-. Install http://gruntjs.com/[Grunt]'s modules and application's dependencies (http://bower.io/[Bower] components). https://github.com/oasp/oasp4js-app-template/wiki/Installation[This wiki page] describes how to do it.
-. Start developing your own application:
-----
-grunt serve
-----
-starts a web server on port 9000, opens a start page of your application in your default browser and waits for your changes which can directly be seen in the browser. For details on how the application template can support you while developing, please refer to the https://github.com/oasp/oasp4js-app-template/wiki/Development[wiki documentation].
+. Install link:Node-Dependencies[dependencies]
+. Start developing your own https://github.com/oasp/oasp4js-sample/wiki/JS-Sample-Start[application]
+
