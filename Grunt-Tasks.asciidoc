@@ -23,7 +23,7 @@ Detailed description
 * configureProxies:server - configures the http proxy
 ** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
 ** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
-* connect:develop
+* connect:develop *TODO*
 * watch - turns resource livereload on (html and css)
 
 ==== serve.dist
@@ -35,7 +35,7 @@ Detailed description
 * build:dist - builds the deployment version (in the app directory, with HTTP caching on)
 * configureProxies:server - configures the http proxy
 ** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
-* connect:dist
+* connect:dist *TODO*
 
 
 
