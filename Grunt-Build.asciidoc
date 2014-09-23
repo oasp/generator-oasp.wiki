@@ -4,16 +4,7 @@
 
 `build:develop` performs a development build: cleans targets, moves & converts project resources (js, html, less/css) and injects bower components.
 
-Works the .tmp directory.
-
-Detailed description:
-
-* clean:develop - performs a clean
-* sprite - create css sprites
-* less:develop - copies the css
-* html2js - *TODO*
-* wiredep - injects bower components
-* copy:develop - copies resources (like html/, i18n/, img/)
+Works in .tmp/ directory.
 
 ==== build:dist
 
@@ -24,18 +15,34 @@ Detailed description:
 * compresses css
 * works in app/ directory.
 
-Detailed description:
+==== build:develop vs build:dist
 
-* clean:dist - performs a clean
+[width="15%",options="header"]
+|=======
+|step type     |build:develop  |build:dist
+|clean         |clean:develop  |clean:dist
+|copy/convert  |sprite         |sprite 
+|copy/convert  |less:develop   |less:dist
+|angular       |html2js        |html2js 
+|bower         |wiredep        |wiredep 
+|optimization  |               |useminPrepare 
+|optimization  |               |concat 
+|angular       |               |ngAnnotate 
+|copy/convert  |copy:develop   |copy:dist
+|minification  |               |uglify
+|optimization  |               |usemin
+|=======
+
+==== Subtask description
+
+* clean:develop/dist - performs a clean
 * sprite - create css sprites
-* less:dist - compresses and copies css
+* less:develop/dist - copies the css
 * html2js - *TODO*
 * wiredep - injects bower components
+* copy:develop/dist - copies resources (like html/, i18n/, img/)
 * useminPrepare - prepares stylesheet and script references for optimization
-* concat - concatenates files
-* ngAnnotate - annotates angular injections (see https://www.npmjs.org/package/grunt-ng-annotate[grunt-ng-annotate])
-* copy:dist - copies resources (like html/, i18n/, img/)
-* uglify - minifies files
 * usemin - optimizes stylesheets and scripts
-
-
+* concat - concatenates resource files
+* ngAnnotate - annotates angular injections (see https://www.npmjs.org/package/grunt-ng-annotate[grunt-ng-annotate])
+* uglify - minifies files
