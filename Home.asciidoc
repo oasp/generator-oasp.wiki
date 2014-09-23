@@ -1,5 +1,4 @@
 = Open Application Standard Platform for JavaScript (OASP4JS)
-== Application Template
 
 The oasp4js application template:
 
