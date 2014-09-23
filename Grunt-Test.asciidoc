@@ -1,0 +1,31 @@
+=== Grunt test tasks
+
+==== build:ci
+
+`build:ci` performs a distribution build and runs a full CI test (link:Grunt-Tasks#builddist[build:dist], karma:ci)
+
+
+==== test
+
+`test` run jslint on the code and runs a full CI test
+
+* jslint
+* karma:ci
+
+==== test:tdd
+
+`test:tdd` runs karma JUnit tests
+
+==== test:tdd:debug
+
+`test:tdd:debug` runs karma JUnit tests in debug mode (Chrome browser)
+
+==== Subtask description
+
+* link:Grunt-Build#builddevelop[build:develop] - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
+* link:Grunt-Build#builddist[build:dist] - builds the deployment version (in the app directory, with HTTP caching on)
+* configureProxies:server - configures the http proxy
+** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
+** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
+* connect:develop/dist *TODO*
+* watch - turns resource livereload on (html and css)
