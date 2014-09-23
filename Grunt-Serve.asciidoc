@@ -21,7 +21,7 @@ Detailed description
 [width="15%",options="header"]
 |=======
 |step type     |serve          |serve:dist
-|build         |build:develop  |link:Grunt-Build#build:dist[build:dist]
+|build         |build:develop  |link:Grunt-Build#builddist[build:dist]
 |connection    |configureProxies:server  |configureProxies:server
 |connection    |connect:develop|connect:dist
 |livereload    |watch          |-
