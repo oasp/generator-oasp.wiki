@@ -8,14 +8,6 @@ TODO:MMA: hardcoded app name in Gruntfile.js (and in config.json)..*
 
 `serve` builds and starts the development server with livereload:
 
-Detailed description
-
-* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
-* configureProxies:server - configures the http proxy
-** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
-** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
-* connect:develop *TODO*
-* watch - turns resource livereload on (html and css)
 
 ==== serve.dist
 
@@ -23,7 +15,24 @@ Detailed description
 
 Detailed description
 
+
+==== serve vs serve.dist
+
+[width="15%",options="header"]
+|=======
+|step type     |serve          |serve:dist
+|build         |build:develop  |link:Grunt-Build#build:dist[build:dist]
+|connection    |configureProxies:server  |configureProxies:server
+|connection    |connect:develop|connect:dist
+|livereload    |watch          |-
+|=======
+
+==== Subtask description
+
+* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
 * build:dist - builds the deployment version (in the app directory, with HTTP caching on)
 * configureProxies:server - configures the http proxy
 ** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
-* connect:dist *TODO*
+** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
+* connect:develop/dist *TODO*
+* watch - turns resource livereload on (html and css)
