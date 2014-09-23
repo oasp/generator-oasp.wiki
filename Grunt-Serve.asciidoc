@@ -18,7 +18,7 @@ Detailed description
 
 ==== serve vs serve.dist
 
-[width="15%",options="header"]
+[width="15%",options="header",cols="e,>,>"]
 |=======
 |step type     |serve          |serve:dist
 |build         |link:Grunt-Build#builddevelop[build:develop]  |link:Grunt-Build#builddist[build:dist]
