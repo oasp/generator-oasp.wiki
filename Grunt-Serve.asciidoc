@@ -29,8 +29,8 @@ Detailed description
 
 ==== Subtask description
 
-* build:develop - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
-* build:dist - builds the deployment version (in the app directory, with HTTP caching on)
+* link:Grunt-Build#builddevelop[build:develop] - builds the development version (in the .tmp directory, with HTTP-response caching turned off)
+* link:Grunt-Build#builddist[build:dist] - builds the deployment version (in the app directory, with HTTP caching on)
 * configureProxies:server - configures the http proxy
 ** detailed proxy configuration in Gruntfile.js (Key: connect.server.proxies)
 ** see https://github.com/drewzboto/grunt-connect-proxy[grunt-connect-proxy] for more details
