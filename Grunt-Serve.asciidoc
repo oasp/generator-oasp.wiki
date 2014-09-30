@@ -1,9 +1,5 @@
 === Grunt serve tasks
 
-*TODO:MMA: convention: split config.json into dev and dist sections (config.dev.xyz, config.dist.xyz)?
-TODO:MMA: duplication in the serve/serve.dist tasks..
-TODO:MMA: hardcoded app name in Gruntfile.js (and in config.json)..*
-
 ==== serve
 
 `serve` builds and starts the development server with livereload:
