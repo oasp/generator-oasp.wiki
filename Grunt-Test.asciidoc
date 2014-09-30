@@ -26,4 +26,3 @@
 * karma:unit_chrome - runs karma.conf.js tests a Chrome browser window and keeps the testserver up
 ** autoWatch options (karma.conf.js) defines if source files are to be watched for changes.
 
-*TODO:JKA:karma.conf.js is in oasp4js-sample, not template*
