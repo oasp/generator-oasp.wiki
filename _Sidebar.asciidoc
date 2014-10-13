@@ -1,7 +1,5 @@
 === Guides
 * link:Home[Getting Started]
-* link:Installation[Installation]
-** link:Node-Dependencies[Node Dependencies]
 * link:Structure[Structure]  
 * link:Development[Development] 
 ** link:Grunt-Tasks[Grunt Tasks]
