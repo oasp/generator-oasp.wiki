@@ -1,7 +1,6 @@
 === Guides
 * link:Home[Home]
 * link:Structure[Application Structure]  
-* link:Development[Using Tools] 
-** link:Grunt-Tasks[Grunt Tasks]
+* link:Grunt-Tasks[Tools] 
 * link:Frameworks[Frameworks and Libraries]
 
