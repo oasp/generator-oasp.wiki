@@ -1,17 +1,15 @@
-=== Prerequisites
-
 ==== Git
-You can check if you have a Git client already installed:
+Check if you have a Git client already installed:
 
 ----
 git --version
 ----
 
-In order to use the application template the following Node modules have to be installed.
+If your OS can not recognize this command, you must install Git. For details please refer to http://git-scm.com[this page].
 
 ==== Node.js
 
-Most of the tools need the Node.js platform. http://nodejs.org/[Here] you can find how to install it.
+Most of tools used in oasp4js need the Node.js platform and its package manager (npm). http://nodejs.org/[Here] you can learn how to install it.
 
 ==== Bower
 
