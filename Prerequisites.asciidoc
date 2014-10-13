@@ -13,14 +13,19 @@ Most of tools used in oasp4js need the Node.js platform and its package manager 
 
 ==== Bower
 
-http://bower.io/[Bower] is a front-end package manager. It can be installed like this:
+Please install the http://bower.io/[Bower] using the npm:
+
 ----
 npm install -g bower
 ----
 
+http://bower.io/[Bower] is a front-end package manager. 
+
 ==== Grunt's command line interface (CLI)
 
-http://gruntjs.com/[Grunt] is a task-runner which needs a command line interface. It can be installed like this:
+Please install the http://gruntjs.com/[Grunt]'s CLI using the npm:
+
 ----
 npm install -g grunt-cli 
 ----
+http://gruntjs.com/[Grunt] is a task-runner.
