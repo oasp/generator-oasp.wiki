@@ -60,9 +60,10 @@ To add custom stylesheets for business module, simply create file +<module>/css/
 @import "main/css/components/mixins";       
 ----
 
-==== +html+ files
+==== +html+ Files
 
-Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. Example:
+Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. According to convention module in which templates are placed is called +app.<module>.templates+, and must be included as dependency per hand. 
+Example:
 
 [source]
 ----
@@ -83,4 +84,56 @@ Other files are simply copied to output. Build system uses https://www.npmjs.org
 </html>
 ----
 
- 
+==== +img+ Files
+
+Image files placed under +img+ directory are simply copied to output. This directory should only contains large images which are used in compination with +<img>+ tag in html. Small icons, assets and other graphical parts of layout should be placed in +<module>/img/sprite+ directory. Build system contains mechanism for merging images into singe mesh for optimization purpose. For "Sprite" images a single image file and corresponding stylesheet will be generated. Please see documentation of plugin https://www.npmjs.org/package/grunt-spritesmith[grunt-spritesmith]. Every file will be placed in aggregated file called +<module>/img/<module>-icons.png+. "Sprite" images can be only png files.
+
+[source]
+----
+└── main                             
+    └── img                              
+        └── sprite                           
+            └──icon-de-24.png    =>   .icon-de-24 {
+                                        background-image: url(../img/main-icons.png);
+                                        background-position: 0px 0px;
+                                        width: 24px;
+                                        height: 24px;
+                                      }   
+----
+
+==== +js+ Files
+
+Build system automatically merges and performs optimization of JS files, thus any number of files can be used within development to make code easy to read. Every module should at least contains file called +<module>/js/<module>.module.js+ with angular module definition for this business module. Generally every module definition should be placed in file with +.module.js+ suffix. This convention is important for future concatenation.
+
+===== +js+ naming convention
+According to Angular Styleguide every angular item should be placed in separate js file.
+
+[frame="topbot",options="header,footer"]
+|======================
+|Angular item   |File name
+|Module         |main.module.js
+|Controller     |sample.controller.js
+|Service        |sample.service.js
+|Factory        |sample.factory.js
+|Directive      |sample.directive.js
+|======================
+
+===== +i18n+ 
+
+Additionally if an application needs internationalization, files with language keys can be placed to +i18n+ directory. This files will be simply copied to output.
+
+=== Summary
+The following table contains general path conventions (based on +app+ directory) used in application (+<module>+ means current module placeholder):
+
+[frame="topbot",options="header,footer"]
+|======================
+|Item  |Path convention
+|Main application angular module       | app.module.js
+|Business module angular module        | <module>/js/<module>.module.js
+|Main Html file                        | index.html
+|Dialog1 html file                     | <module>/html/dialog-1.html
+|Cached dialog2 html file              | <module>/html/cached/dialog-1.html
+|Less module                           | <module>/css/<module>.less
+|Image                                 | <module>/img/image.png
+|Sprite Image                          | <module>/img/sprite/image.png
+|======================
