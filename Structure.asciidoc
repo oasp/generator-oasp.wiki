@@ -28,8 +28,48 @@ contains code responsible for bootstraping application. This file should contain
 
 ==== +index.html+ main html file
 
-contains main frame for application: style links, script tags, some layout parts. 
+contains main frame for application: style links, script tags, some layout parts. Generally this file can be freely modified apart from some parts. The following parts have a special meaning for build system:
+[frame="topbot",options="header,footer"]
+|======================
+|Item  |Meaning |Grunt Plugin
 
+|+<!-- process:styles -->+
+
++<!-- /process -->+  | 
+Responsible for automatic css inclusion. 
+This tag will be simply replaced by list of stylesheets. | https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml]
+
+|+<!-- process:scripts -->+
+
++<!-- /process -->+ | 
+Responsible for automatic scripts inclusion. Will be replaced for example by:
+
++<script src="app.module.js"></script>+
+
++<script src="main/js/main.module.js"></script>+
+
++<script src="main/js/app.controller.js"></script>+ | https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml]
+
+|+<!-- bower:js -->+ 
+
++<!-- endbower -->+  | 
+Responsible for automatic libraries inclusion.
+This tag will be simply by libraries defined in +bower.json+ file. | https://www.npmjs.org/package/grunt-wiredep[grunt-wiredep]
+
+|+<!-- build:js js/app.js -->+
+
++<!-- endbuild -->+  | 
+Files placed within this tag will be merged and optimized into one file called +js/app.js+ during +build:dist+(build for production) | https://www.npmjs.org/package/grunt-usemin[grunt-usemin]
+
+
+|+<!-- build:remove -->+
+
++<script src="//localhost:35729/livereload.js"></script>+
+
++<!-- endbuild -->+ | 
+Live reload feature - will be removed in production build. | https://www.npmjs.org/package/grunt-usemin[grunt-usemin]
+
+|======================
 === Business module layout
 [source]
 ----
@@ -121,7 +161,7 @@ According to Angular Styleguide every angular item should be placed in separate 
 |Directive      |sample.directive.js
 |======================
 
-===== +i18n+ 
+==== +i18n+ 
 
 Additionally if an application needs internationalization, files with language keys can be placed to +i18n+ directory. This files will be simply copied to output.
 
