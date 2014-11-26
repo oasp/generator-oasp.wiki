@@ -59,3 +59,12 @@ Javascript source code (e.g. controllers, services) goes here.
 ==== +index.html+ main index html file
 
 OP:MMA: should index.html not be in +html/index.html+ ? +
+
++
+    ├── docs                          ├── docs
+    │   ├── examples.adoc             │   ├── examples.html
+    │   └── examples            =>    │   └── examples
+    │       ├── html.adoc             │       ├── html.html
+    │       └── docbook.adoc          │       └── docbook.html
+    └── index.adoc                    └── index.html
++
