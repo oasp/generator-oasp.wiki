@@ -1,70 +1,61 @@
 == Application Structure
-
-TODO: screenshot
+[source]
+----
+    └── app                        
+        ├── bower_components       
+        ├── component-1            
+        ├── component-2  
+        ├── main
+        ├── app.module.js
+        ├── app.module.spec.js
+        └── index.html
+----
 
 === app Directory structure
 
+Main application directory contains three types items: bower_components, any number of business modules and main application scripts.
+ 
 ==== +bower_components+ Bower components
 
-contains automatically installed bower_components +
-OP:MMA: do we want to keep them in the app dir?
+contains automatically installed libraries by bower. This directory should not be checked in into repository.
 
-==== +css+ CSS stylesheets
+==== +app.module.js+ main application module
 
-OP:MMA: Less is recommended?
+contains code responsible for bootstraping application. This file should contains at least main module declaration. Generally, all global configuration should be placed in this file.
 
-==== +html+ HTML view templates        
+==== +index.html+ main html file
 
-General rules:
+contains main frame for application: style links, script tags, some layout parts. 
 
-* Main content goes in +main+ subdir +
-* One subdirectory per business module, e.g. +table-mgmt, order-mgmt+ +
-* Angular-cached content goes into cached subdir (+main/cached/sign-in.html+)
-  see https://docs.angularjs.org/api/ng/service/$templateCache[angular $templateCache]
+=== Business module layout
+[source]
+----
+    └── main                        
+        ├── css
+        │   ├── components
+        │   │   ├── mixins.less
+        │   │   └── variables.less               
+        │   └── main.less  
+        ├── html
+        │   ├── cached
+        │   │   └── dialog1.html             
+        │   └── dialog2.html  
+        ├── img
+        │   ├── sprite
+        │   │   └── icon1.png             
+        │   ├── img.jpg   
+        │   └── img2.png  
+        ├── js
+        │   └──main.module.js 
+        └── i18n
+            └─locale-de.json        
+----
+==== +css+ Stylesheets
 
-==== +i18n+ Localization files 
-
-Naming convention: +
-+locale-<lang>.json+
-
-Example: +
-+{
-    "OASP": { 
-        "LOGGED_IN_AS": "Logged in as", 
-        "LANGUAGE": "Language" 
-    } 
-}+
-
-==== +img+ Images
-
-OP:MMA: img referencing conventions / css where possible?* 
-OP:MMA: preferred format PNG?
-
-==== +js+ Javascript source code
-
-Javascript source code (e.g. controllers, services) goes here.
-
-* main angular module goes in +js/app.js+ +
-* top-level structure should reflect the +html+ section +
-  (i.e. one subdirectory per business module, e.g. +table-mgmt, order-mgmt+) +
-* the main angular module goes in +main/main.js+ OP:MMA:mock conventions?* 
-* controllers and services for each module go in subdirectories of the respective business modules +
-  e.g. +js/table-mgmt/controllers+ +
-  e.g. +js/table-mgmt/services+ +
-* one controller per source file
-* one service per source file  
-
-* OP:MMA:general rules concerning splitting controllers? +
-
-==== +index.html+ main index html file
-
-OP:MMA: should index.html not be in +html/index.html+ ? +
-
-+
-    ├── docs                          ├── docs
-    │   ├── examples.adoc             │   ├── examples.html
-    │   └── examples            =>    │   └── examples
-    │       ├── html.adoc             │       ├── html.html
-    │       └── docbook.adoc          │       └── docbook.html
-    └── index.adoc                    └── index.html
-+
+To add custom stylesheets for business module, simply create file +<module>/css/<module>.less+. This file will be automatically compiled into css and attached to common css file served to client. Variables and mixins defined in other modules are visible and can be reused, but generic and common code should be generally placed in main module. To make the less code easily readable and understandable for other, its recommended to spread large less files into smaller parts and use include mechanism to connect them to +<module>/css/<module>.less+ file. +main.less+ file could look like this:
+[source]
+----
+@import "bower_components/bootstrap/less/bootstrap";
+@import "main/css/components/variables";
+@import "main/css/components/mixins";       
+----
