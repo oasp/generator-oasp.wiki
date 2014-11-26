@@ -59,3 +59,28 @@ To add custom stylesheets for business module, simply create file +<module>/css/
 @import "main/css/components/variables";
 @import "main/css/components/mixins";       
 ----
+
+==== +html+ files
+
+Business module can contain two types of templates: server from server on demand and cached in angular $templateCache service. Files placed under +<module>/html/cached+ directory are converted into angular $templateCache entry. Example:
+
+[source]
+----
+└── main                              angular.module('app.main.templates', [])
+    └── html                              .run(['$templateCache', function ($templateCache) {
+        ├── cached                            
+        │   ├── page-not-found.html    =>     $templateCache.put("main/html/page-not-found.html", "<html></html>");
+        │   └── welcome.html           =>     $templateCache.put("main/html/welcome.html", "<html></html>");
+        └── dialog2.html                   };
+----
+Other files are simply copied to output. Build system uses https://www.npmjs.org/package/grunt-processhtml[grunt-processhtml] which allows to use inclusions within html files. For this purpose the following tag can be used:
+[source]
+----
+<html>
+<body>
+<!-- process:include main/html/another-file.html --><!-- /process -->
+</body>
+</html>
+----
+
+ 
