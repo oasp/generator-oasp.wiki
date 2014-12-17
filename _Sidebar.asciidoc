@@ -2,6 +2,7 @@
 * link:Home[Home]
 * link:Prerequisites[Prerequisites]
 * link:Structure[Application Structure]  
-* link:Grunt-Tasks[Tools] 
+* link:Grunt-Tasks[Grunt Tasks]
+** link:Grunt-Serve[Serve]
 
 
