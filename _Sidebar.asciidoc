@@ -4,5 +4,8 @@
 * link:Structure[Application Structure]  
 * link:Grunt-Tasks[Grunt Tasks]
 ** link:Grunt-Serve[Serve]
+** link:Grunt-Build[Build]
+** link:Grunt-Test[Test]
+** link:Grunt-Other[Other]
 
 
