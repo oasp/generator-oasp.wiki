@@ -1,5 +1,6 @@
 === Guides
 * link:Home[Home]
+* link:Prerequisites[Prerequisites]
 * link:Structure[Application Structure]  
 * link:Grunt-Tasks[Tools] 
 
