@@ -20,11 +20,11 @@ npm install -g bower
 ----
 http://bower.io/[Bower] is a front-end package manager. 
 
-==== Grunt's command line interface (CLI)
+==== Gulp
 
-Install the http://gruntjs.com/[Grunt]'s CLI using the npm:
+Install the http://gulpjs.com/[Gulp] using the npm:
 
 ----
-npm install -g grunt-cli 
+npm install -g gulp 
 ----
-http://gruntjs.com/[Grunt] is a task-runner.
+http://gulpjs.com/[Grunt] is a build system.
