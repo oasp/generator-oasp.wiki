@@ -5,4 +5,4 @@
 ** link:Application-Structure[Structure]
 ** link:Application-Features[Features]
 ** link:Application-Naming[Naming convention]
-** link:Application-Path-Convention[Path convention]
+** link:Path-Convention[Path convention]
