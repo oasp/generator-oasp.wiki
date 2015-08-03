@@ -7,7 +7,22 @@ toc::[]
 
 === Angular template caching generation
 
-=== Angular template caching generation
+Every module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files with suffix  +.tpl.html+ are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
+Example:
+
+[source]
+----
+└── main                        angular.module('app.main.templates', [])
+    ├── dialog-1                  .run(['$templateCache', function ($templateCache) {  
+    │   └── dialog-1.tpl.html   =>   $templateCache.put("main/dialog-1/dialog-1.html", "<html></html>")                      
+	├── component-1    
+    │   ├── template-1.tpl.html =>   $templateCache.put("main/component-1/template-1.html", "<html></html>")                      
+	│   └── template-2.tpl.html =>   $templateCache.put("main/component-1/template-2.html", "<html></html>")                             
+    └── dialog2.html              });
+----
+Other, not cached files are simply copied to an output.
+
+
 
 === Jasmine + Karma
 
