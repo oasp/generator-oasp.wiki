@@ -149,19 +149,3 @@ According to the Angular Styleguide every angular item should be placed in a sep
 ==== i18n directory
 
 The +i18n+ directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check link:adding-business-module#i18n-files[this description].
-
-=== Path conventions
-The following table contains general path conventions (in the +app+ directory) used in the application (+<module>+ is a placeholder for the given module's name):
-
-[frame="topbot",options="header,footer"]
-|======================
-|Item  |Path convention
-|Main application angular module       | app.module.js
-|Business module angular module        | <module>/js/<module>.module.js
-|Main Html file                        | index.html
-|Dialog1 html file                     | <module>/html/dialog-1.html
-|Cached dialog2 html file              | <module>/html/cached/dialog-2.html
-|Less module                           | <module>/css/<module>.less
-|Image                                 | <module>/img/image.png
-|Sprite Image                          | <module>/img/sprite/image.png
-|======================
