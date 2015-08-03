@@ -1,9 +1,6 @@
 :toc:
 toc::[]
 
-
-
-
 == Features
 
 === Sprite concatenation
