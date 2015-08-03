@@ -3,3 +3,5 @@
 * link:Prerequisites[*Prerequisites*]
 * *Application Template*
 ** link:Application-Structure[Structure]
+** link:Application-Features[Features]
+** link:Application-Naming[Naming convention]
