@@ -6,3 +6,4 @@
 ** link:Application-Features[Features]
 ** link:Application-Naming[Naming convention]
 ** link:Path-Convention[Path convention]
+* *Additional generators
