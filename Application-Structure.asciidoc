@@ -89,21 +89,7 @@ The main css stylesheet in the +css+ directory is named +main.less+. It contains
 @import "main/dialog-1/dialog-1";
 ----
 
-==== html directory
 
-The main module and every business module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files placed under the +<module>/html/cached+ directory are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
-Example:
-
-[source]
-----
-└── main                              angular.module('app.main.templates', [])
-    └── html                              .run(['$templateCache', function ($templateCache) {
-        ├── cached                            
-        │   ├── page-not-found.html    =>     $templateCache.put("main/html/page-not-found.html", "<html></html>");
-        │   └── welcome.html           =>     $templateCache.put("main/html/welcome.html", "<html></html>");
-        └── dialog2.html                   };
-----
-Other, not cached files are simply copied to an output.
 
 ==== img directory
 
