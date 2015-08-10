@@ -4,15 +4,15 @@ toc::[]
 == Application Structure
 [source]
 ---------------------------------
-    └── bower_components       
-    └── app                        
-        ├── business-module-1            
-        ├── business-module-2  
-        ├── main
-        ├── app.module.js
-        ├── app.less
-        ├── app.module.spec.js
-        └── index.html
+└── bower_components       
+└── app                        
+	├── business-module-1            
+	├── business-module-2  
+	├── main
+	├── app.module.js
+	├── app.less
+	├── app.module.spec.js
+	└── index.html
 ---------------------------------
 
 === Structure of the app directory
@@ -66,19 +66,19 @@ Files placed within this tag will be merged and optimized into one file called +
 === Main module layout
 [source]
 ----
-    └── main                        
-        ├── dialog-1
-        │   ├── dialog-1.controller.js
-        │   ├── dialog-1.controller.spec.js
-        │   ├── dialog-1.less
-        │   └── dialog-1.tpl.html
-        ├── img
-        │   └── sprite 
-        ├── i18n
-        │   ├── locale-de.json
-        │   └── locale-en.json
-        ├── main.module.js            
-        └── main.less
+└── main                        
+	├── dialog-1
+	│   ├── dialog-1.controller.js
+	│   ├── dialog-1.controller.spec.js
+	│   ├── dialog-1.less
+	│   └── dialog-1.tpl.html
+	├── img
+	│   └── sprite 
+	├── i18n
+	│   ├── locale-de.json
+	│   └── locale-en.json
+	├── main.module.js            
+	└── main.less
 ----
 ==== CSS
 
