@@ -5,6 +5,21 @@ toc::[]
 
 === Sprite concatenation
 
+Image files placed under the +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tags in html. Small icons, assets and other graphical parts of layout should be placed in the +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
+
+[source]
+----
+└── main                             
+    └── img                              
+        └── sprite                           
+            └──icon-de-24.png    =>   .icon-de-24 {
+                                        background-image: url(../img/main-icons.png);
+                                        background-position: 0px 0px;
+                                        width: 24px;
+                                        height: 24px;
+                                      }   
+----
+
 === Angular template caching generation
 
 Every module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files with suffix  +.tpl.html+ are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
