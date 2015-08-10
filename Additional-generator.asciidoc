@@ -1,18 +1,9 @@
 == Module generator
-....
-Usage:
-	yo oasp:app [options] 
-Options:
-	--help              # Print the generator's options and usage
-	--skip-cache        # Do not remember prompt answers              Default: false
-	--skip-install      # Do not automatically install dependencies   Default: false
-	--app-name          # App name, also used as angular module name  Default: app
-	--src-path          # Base path for sources                       Default: app
-	--test-path         # Base path for specs                         Default: app
-	--temp-path         # Base temp path                              Default: .tmp
-	--dist-path         # Base output path                            Default: dist
-	--test-output-path  # Base path for test reports and coverage     Default: test-output
-....
+Usage: `yo oasp:module <module-name>`
+
+Generator which allows to generate additional module. It can be started either from project root or from any source catalog. Generator finds the closest parent module and connects angular dependency.
+
+
 == Controller generator
 == Dialog generator
 == Directive generator
