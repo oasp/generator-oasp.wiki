@@ -30,7 +30,7 @@ Other, not cached files are simply copied to an output.
 
 === With proxy development
 
-=== With proxy development
+=== Minification
 
 === Automatic scripts injection
 
