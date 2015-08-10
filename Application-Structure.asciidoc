@@ -110,28 +110,6 @@ Image files placed under the +img+ directory are simply copied to an output. Thi
 
 For further information regarding providing images for your own business module please check link:adding-business-module#img-files[this description].
 
-==== js directory
-
-The build system automatically merges and performs optimization of JS files in the +js+ directory, thus any number of files can be used during development to make code easy to read. Every module should contain at least one file named according to the following convention:
-
- +<module>/js/<module>.module.js+ 
-
-with a definition of an angular module for this business module. Generally every module definition should be placed in a file with a +.module.js+ suffix. This convention is important for future concatenation.
-
-For further information regarding an example of a js module for the business module, please check link:adding-business-module#js-files[this description].
-
-===== js naming convention
-According to the Angular Styleguide every angular item should be placed in a separate js file.
-
-[frame="topbot",options="header,footer"]
-|======================
-|Angular item   |File name
-|Module         |main.module.js
-|Controller     |sample.controller.js
-|Service        |sample.service.js
-|Directive      |sample.directive.js
-|======================
-
 ==== i18n directory
 
 The +i18n+ directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check link:adding-business-module#i18n-files[this description].
