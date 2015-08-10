@@ -20,10 +20,12 @@ C:\projects\new-oasp-app\app\new-module\sub-module>pass:quotes[*yo oasp:module n
    pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.module.js]
    pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.less]
 -----
+
 == Controller generator
 Usage: `yo oasp:controller <controller-name>`
 
 Allows to create controller and its spec in working directory. Generator respects current paths configuration.
+
 [subs="verbatim,macros"]
 -----
 C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:controller new-controller*]
@@ -32,6 +34,9 @@ C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:controller new-cont
 -----
 == Dialog generator
 Usage: `yo oasp:dialog <dialog-name> [<module-name>]`
+
+Generates controller, spec and template. Respects current path configuration. If called with `[<module-name>]` generates dialog under `app/<module-name>`
+
 [subs="verbatim,macros"]
 -----
 C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:dialog dialog-1*]
@@ -42,7 +47,9 @@ C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:dialog dialog-1*]
   
 == Directive generator
 
-Usage: `yo oasp:dialog <directive -name>`
+Usage: `yo oasp:directive  <directive -name>`
+
+Creates directive and spec for it. Respects current path configuration.
 
 [subs="verbatim,macros"]
 -----
