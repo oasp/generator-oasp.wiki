@@ -3,7 +3,12 @@ Usage: `yo oasp:module <module-name>`
 
 Generator which allows to generate additional module. It can be started either from project root or from any source catalog. Generator finds the closest parent module and connects angular dependency.
 
-
+-----
+C:\projects\temp\new-oasp-app>yo oasp:module new-module
+   *inject* app.newModule into app.module.js
+   create app\new-module\new-module.module.js
+   create app\new-module\new-module.less
+-----
 == Controller generator
 == Dialog generator
 == Directive generator
