@@ -1,0 +1,17 @@
+== Application Naming conventions
+
+The build system automatically merges and performs optimization of JS files, thus any number of files can be used during development to make code easy to read. In cancatenation of Angular JS applications it important to put module definitions before loading reference to given module.
+
+As of this every module definition should be placed in a file with a +.module.js+ suffix.
+
+=== js naming convention
+According to the Angular Styleguide every angular item should be placed in a separate js file, to make navigating between modules easier. Thus OASP template uses following naming convention in JS files:
+
+[frame="topbot",options="header,footer"]
+|======================
+|Angular item   |File name
+|Module         |main.module.js
+|Controller     |sample.controller.js
+|Service        |sample.service.js
+|Directive      |sample.directive.js
+|======================
