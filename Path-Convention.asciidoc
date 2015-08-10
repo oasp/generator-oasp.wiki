@@ -4,7 +4,7 @@ The following table contains general path conventions (in the +app+ directory) u
 [frame="topbot",options="header,footer"]
 |======================
 |Item  |Path convention
-|Main application angular module       | app.module.js
+|Main application angular module       | <appName>.module.js
 |Business module angular module        | <module>/<module>.module.js
 |Main Html file                        | index.html
 |Dialog1 html file                     | <module>/dialog-1/dialog-1.html
