@@ -1,4 +1,0 @@
-== Module generator
-== Controller generator
-== Dialog generator
-== Directive generator
