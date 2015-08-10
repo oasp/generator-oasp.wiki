@@ -88,8 +88,3 @@ The main css stylesheet in the +css+ directory is named +main.less+. It contains
 @import "../bower_components/bootstrap/less/bootstrap";
 @import "main/dialog-1/dialog-1";
 ----
-
-
-==== i18n directory
-
-The +i18n+ directory holds internationalization files with translation key-value pairs. For further information regarding adding internationalized labels to your own business module please check link:adding-business-module#i18n-files[this description].
