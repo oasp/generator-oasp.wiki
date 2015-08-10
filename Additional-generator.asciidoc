@@ -21,5 +21,10 @@ C:\projects\temp\new-oasp-app\app\new-module\sub-module>pass:quotes[*yo oasp:mod
    pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.less]
 -----
 == Controller generator
+Usage: `yo oasp:controller <controller-name>`
+
+Allows to create controller and its spec in working directory. Generator respects current paths configuration.
+
+
 == Dialog generator
 == Directive generator
