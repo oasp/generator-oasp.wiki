@@ -5,10 +5,10 @@ Generator which allows to generate additional module. It can be started either f
 
 [subs="verbatim,macros"]
 -----
-C:\projects\temp\new-oasp-app>yo oasp:module new-module
-   pass:quotes[*inject* app.newModule into app.module.js]
-   create app\new-module\new-module.module.js
-   create app\new-module\new-module.less
+C:\projects\temp\new-oasp-app> pass:quotes[*yo oasp:module new-module*]
+   pass:quotes[*inject* app.newModule *into* app.module.js]
+    pass:quotes[*create* app\new-module\new-module.module.js]
+    pass:quotes[*create* app\new-module\new-module.less]
 -----
 == Controller generator
 == Dialog generator
