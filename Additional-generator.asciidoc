@@ -6,7 +6,7 @@ Generator which allows to generate additional module. It can be started either f
 ==== Creating module from project root
 [subs="verbatim,macros"]
 -----
-C:\projects\temp\new-oasp-app> pass:quotes[*yo oasp:module new-module*]
+C:\projects\new-oasp-app> pass:quotes[*yo oasp:module new-module*]
    pass:quotes[*inject* app.newModule *into* app.module.js]
    pass:quotes[*create* app\new-module\new-module.module.js]
    pass:quotes[*create* app\new-module\new-module.less]
@@ -15,7 +15,7 @@ C:\projects\temp\new-oasp-app> pass:quotes[*yo oasp:module new-module*]
 ==== Creating module from any sub directory
 [subs="verbatim,macros"]
 -----
-C:\projects\temp\new-oasp-app\app\new-module\sub-module>pass:quotes[*yo oasp:module new-sub-module*]
+C:\projects\new-oasp-app\app\new-module\sub-module>pass:quotes[*yo oasp:module new-sub-module*]
    pass:quotes[*inject* app.newModule.newSubModule *into* new-module.module.js]
    pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.module.js]
    pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.less]
@@ -24,7 +24,11 @@ C:\projects\temp\new-oasp-app\app\new-module\sub-module>pass:quotes[*yo oasp:mod
 Usage: `yo oasp:controller <controller-name>`
 
 Allows to create controller and its spec in working directory. Generator respects current paths configuration.
-
-
+[subs="verbatim,macros"]
+-----
+C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:controller new-controller*]
+   pass:quotes[*create* app\new-module\new-controller.controller.js]
+   pass:quotes[*create* test\new-module\new-controller.controller.spec.js]
+-----
 == Dialog generator
 == Directive generator
