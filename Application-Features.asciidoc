@@ -38,6 +38,9 @@ Example:
 Other, not cached files are simply copied to an output.
 
 
+==== i18n
+
+The +i18n+ directory holds internationalization files with translation key-value pairs. i18n files are simply copied into output, and can be easli integrated with for example angular-translate.
 
 === Jasmine + Karma
 
