@@ -31,14 +31,24 @@ C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:controller new-cont
    pass:quotes[*create* test\new-module\new-controller.controller.spec.js]
 -----
 == Dialog generator
-
+Usage: `yo oasp:dialog <dialog-name> [<module-name>]`
+[subs="verbatim,macros"]
+-----
+C:\projects\new-oasp-app\app\new-module>pass:quotes[*yo oasp:dialog dialog-1*]
+   pass:quotes[*create* app\new-module\dialog-1\dialog-1.tpl.html]
+   pass:quotes[*create* app\new-module\dialog-1\dialog-1.controller.js]
+   pass:quotes[*create* test\new-module\dialog-1\dialog-1.controller.spec.js]
+-----
+  
 == Directive generator
+
+Usage: `yo oasp:dialog <directive -name>`
 
 [subs="verbatim,macros"]
 -----
 C:\projects\new-oasp-app\app\new-module>mkdir new-component
 C:\projects\new-oasp-app\app\new-module>cd new-component
-C:\projects\new-oasp-app\app\new-module\new-component>pass:quotes[*yo oasp:directive new*]
+C:\projects\new-oasp-app\app\new-module\new-component>pass:quotes[*yo oasp:directive new-component*]
    pass:quotes[*create* app\new-module\new-component\new-component.directive.js]
    pass:quotes[*create* test\new-module\new-component\new-component.directive.spec.js]
 -----
