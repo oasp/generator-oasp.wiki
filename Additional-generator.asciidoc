@@ -3,12 +3,22 @@ Usage: `yo oasp:module <module-name>`
 
 Generator which allows to generate additional module. It can be started either from project root or from any source catalog. Generator finds the closest parent module and connects angular dependency.
 
+=== Creating module from project root
 [subs="verbatim,macros"]
 -----
 C:\projects\temp\new-oasp-app> pass:quotes[*yo oasp:module new-module*]
    pass:quotes[*inject* app.newModule *into* app.module.js]
    pass:quotes[*create* app\new-module\new-module.module.js]
    pass:quotes[*create* app\new-module\new-module.less]
+-----
+
+=== Creating module from any sub directory
+[subs="verbatim,macros"]
+-----
+C:\projects\temp\new-oasp-app\app\new-module\sub-module>pass:quotes[*yo oasp:module new-sub-module*]
+   pass:quotes[*inject* app.newModule.newSubModule *into* new-module.module.js]
+   pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.module.js]
+   pass:quotes[*create* app\new-module\sub-module\new-sub-module\new-sub-module.less]
 -----
 == Controller generator
 == Dialog generator
