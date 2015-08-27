@@ -80,6 +80,17 @@ Please use one of the following gulp tasks to run tests:
 `gulp test` generates test coverage report as well. After correct test execution, `test-output/coverage` directory will contain ready coverage report in `lcov` and `html` format.
 
 === Configurable source and testSource roots
+Template allows to configure among other things roots for your source and test source code. Application generated with default options with `yo oasp` will keep source code and unit tests next to each other. You can change every of root paths by setting appropriate flag during generation. 
+
+[options="header,footer"]
+|=======================
+|Col 1|Col 2      |Col 3
+|1    |Item 1     |a
+|2    |Item 2     |b
+|3    |Item 3     |c
+|6    |Three items|d
+|=======================
+  
 === With proxy development
 === Minification
 === Automatic scripts injection
