@@ -62,7 +62,9 @@ Application template allows to make inclusions in html files, for example to eli
 </html>
 ----
 === Jasmine + Karma
-Karma and Jasmine have been integrated as default solution for testing. Please use one of the following gulp tasts to run tests:
+Karma and Jasmine have been integrated as default solution for testing. Beyond test runner and unit framework, template contains build in JUnit reporter( please look for `test-results.xml` file in `test-output` directory) for Jasmine and test coverage reports. What provides smooth integration with Continues integration and code quality tools like Jenkins or SonarQube.
+
+Please use one of the following gulp tasks to run tests:
 
 `gulp test` - run tests from command line in phantomjs browser
 
@@ -75,6 +77,8 @@ Karma and Jasmine have been integrated as default solution for testing. Please u
 *Please note that every test process runs linting as well.* 
 
 === Test coverage
+`gulp test` generates test coverage report as well. After correct test execution, `test-output/coverage` directory will contain ready coverage report in `lcov` and `html` format.
+
 === Configurable source and testSource roots
 === With proxy development
 === Minification
