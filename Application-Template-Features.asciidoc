@@ -62,9 +62,7 @@ Application template allows to make inclusions in html files, for example to eli
 </html>
 ----
 === Jasmine + Karma
-Karma and Jasmine have been integrated as default solution for testing.
-
-Please use one of the following gulp tasts to run tests:
+Karma and Jasmine have been integrated as default solution for testing. Please use one of the following gulp tasts to run tests:
 
 `gulp test` - run tests from command line in phantomjs browser
 
@@ -74,7 +72,7 @@ Please use one of the following gulp tasts to run tests:
 
 `gulp lint` - run linting process(JsHint as build in solution)
 
-Please note that every test process runs linting as well. 
+*Please note that every test process runs linting as well.* 
 
 === Test coverage
 === Configurable source and testSource roots
