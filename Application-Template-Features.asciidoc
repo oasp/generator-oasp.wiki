@@ -42,7 +42,7 @@ Other, not cached files are simply copied to an output.
 
 The `i18n` directory holds internationalization files with translation key-value pairs. i18n files are simply copied into output, and can be easily integrated with for example angular-translate.
 
-=== Html nesting
+=== HTML nesting
 
 Application template allows to make inclusions in html files, for example to eliminate duplicated code. The following code will include `dialog-1-inner.html` in `dialog-1.tpl.html`:
 
@@ -64,6 +64,17 @@ Application template allows to make inclusions in html files, for example to eli
 === Jasmine + Karma
 Karma and Jasmine have been integrated as default solution for testing.
 
+Please use one of the following gulp tasts to run tests:
+
+`gulp test` - run tests from command line in phantomjs browser
+
+`gulp test:tdd` - run tests from command line in phantomjs browser, and wait for changes
+
+`gulp test:tdd:debug` - run tests from command line in chrome browser for debugging purpose
+
+`gulp lint` - run linting process(JsHint as build in solution)
+
+Please note that every test process runs linting as well. 
 
 === Test coverage
 === Configurable source and testSource roots
