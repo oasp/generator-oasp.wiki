@@ -5,7 +5,7 @@ toc::[]
 
 === Sprite concatenation
 
-Image files placed under the +img+ directory are simply copied to an output. This directory should contain only large images which are used in combination with +<img>+ tags in html. Small icons, assets and other graphical parts of layout should be placed in the +/img/sprite+ directory - these files are merged into a single png sprite mesh file (+sprite.png+). Additionally, the corresponding css classes are created for these images in the +sprite.css+ file. 
+Image files placed under the `img` directory are simply copied to an output. This directory should contain only large images which are used in combination with `<img>` tags in html. Small icons, assets and other graphical parts of layout should be placed in the `/img/sprite` directory - these files are merged into a single png sprite mesh file (`sprite.png`). Additionally, the corresponding css classes are created for these images in the `sprite.css` file. 
 
 [source]
 ----
@@ -22,7 +22,7 @@ Image files placed under the +img+ directory are simply copied to an output. Thi
 
 === Angular template caching generation
 
-Every module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files with suffix  +.tpl.html+ are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
+Every module can contain two types of templates: served from a server on demand and cached in an angular $templateCache service. Files with suffix  `.tpl.html` are converted into entries of the angular's $templateCache. According to convention a module which contains templates is called +app.<module>.templates+ and must be manually included as a dependency. 
 Example:
 
 [source]
@@ -40,11 +40,11 @@ Other, not cached files are simply copied to an output.
 
 ==== i18n
 
-The +i18n+ directory holds internationalization files with translation key-value pairs. i18n files are simply copied into output, and can be easily integrated with for example angular-translate.
+The `i18n` directory holds internationalization files with translation key-value pairs. i18n files are simply copied into output, and can be easily integrated with for example angular-translate.
 
 === Html nesting
 
-Application template allows to make inclusions in html files. The following code will include +dialog-1-inner.html+ in +dialog-1.tpl.html+:
+Application template allows to make inclusions in html files, for example to eliminate duplicated code. The following code will include `dialog-1-inner.html` in `dialog-1.tpl.html`:
 
 [source]
 ----
@@ -53,7 +53,6 @@ Application template allows to make inclusions in html files. The following code
         ├── dialog-1.tpl.html
         └── dialog-1-inner.html 
 ----
-
 [source]
 ----
 <html>
@@ -62,8 +61,10 @@ Application template allows to make inclusions in html files. The following code
 </body>
 </html>
 ----
-
 === Jasmine + Karma
+Karma and Jasmine have been integrated as default solution for testing.
+
+
 === Test coverage
 === Configurable source and testSource roots
 === With proxy development
