@@ -84,11 +84,9 @@ Template allows to configure among other things roots for your source and test s
 
 [options="header"]
 |=======================
-|Option|Default value | yo oasp \<\<flag\>\> | Example path
+|Option|Default value | yo oasp <flag> | Example path
 |Source root     |app     | --src-path=app | `app/component-1/file.js
-|2    |Item 2     |b
-|3    |Item 3     |c
-|6    |Three items|d
+|Spec root     |app     | --test-path=app | `app/component-1/file.spec.js
 |=======================
   
 === With proxy development
