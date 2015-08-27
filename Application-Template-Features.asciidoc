@@ -94,8 +94,7 @@ Template allows to configure among other things roots for your source and test s
   
 === With proxy development
 Generated application contains build in rest proxy which delegates rest calls to background server. Please analyse `gulp/proxy.js` file. Generated proxy contains hardcoded mapping for `/services/*` and `/websocket/*` urls.
-Default destination can be reconfigured in `config.json` file.
-
+Default destination can be reconfigured in `config.json`. Feel free to modify routing logic implemented in `gulp/proxy.js`file.
 
 [source]
 ----
@@ -110,7 +109,12 @@ Example rewrite(browser->backend): `http://localhost:9000/services/rest/product`
 
 
 === Minification
+In productive build (`gulp build:dist`) js and css sources are being minificated and prepared for productive deployment. `dist` directory should contain than one `index.html` file, 2 separate files one for vendor`s sources and one for app`s sources and one css file. File names are augmented with checksum which guarantees browsers cache invalidation on redeployment of new version of an app.
+
 === Automatic scripts injection
+Template automatically discovers application sources. Simply place your js files in app directory and they will be automatically injected in `index.html` file.
+
+Please do not remove special comments placed in `index.html` like `<!-- inject:js -->` - its the placeholder which indicates where sources should be injected.
 
 
 
