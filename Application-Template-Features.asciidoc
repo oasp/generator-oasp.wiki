@@ -13,7 +13,7 @@ Image files placed under the +img+ directory are simply copied to an output. Thi
     └── img                              
         └── sprite                           
             └──icon-de-24.png    =>   .icon-de-24 {
-                                        background-image: url(../img/main-icons.png);
+                                        background-image: url(../img/sprite.png);
                                         background-position: 0px 0px;
                                         width: 24px;
                                         height: 24px;
@@ -40,16 +40,36 @@ Other, not cached files are simply copied to an output.
 
 ==== i18n
 
-The +i18n+ directory holds internationalization files with translation key-value pairs. i18n files are simply copied into output, and can be easli integrated with for example angular-translate.
+The +i18n+ directory holds internationalization files with translation key-value pairs. i18n files are simply copied into output, and can be easily integrated with for example angular-translate.
+
+=== Html nesting
+
+Application template allows to include make inclusions in html files 
+
+[source]
+----
+└── component-1                        
+    └── dialog-1    
+        ├── dialog-1.tpl.html
+        └── dialog-1-inner.html 
+----
+
+[source]
+----
+<html>
+<body>
+<!-- process:include component-1/dialog-1/dialog-1-inner.html --><!-- /process -->
+</body>
+</html>
+----
+
+
 
 === Jasmine + Karma
-
 === Test coverage
-
+=== Configurable source and testSource roots
 === With proxy development
-
 === Minification
-
 === Automatic scripts injection
 
 
