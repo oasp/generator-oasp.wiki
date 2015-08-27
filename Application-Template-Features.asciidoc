@@ -93,9 +93,24 @@ Template allows to configure among other things roots for your source and test s
 |=======================
   
 === With proxy development
+Generated application contains build in rest proxy which delegates rest calls to background server. Please analyse `gulp/proxy.js` file. Generated proxy contains hardcoded mapping for `/services/*` and `/websocket/*` urls.
+Default destination can be reconfigured in `config.json` file.
+
+
+[source]
+----
+{
+    "proxy": {
+        "baseUrl": "http://localhost:8081",
+        "context": "/oasp4j-sample-server"
+    }
+}
+----
+Example rewrite(browser->backend): `http://localhost:9000/services/rest/product` -> `http://localhost:8081/oasp4j-sample-server/services/rest/product`
+
+
 === Minification
 === Automatic scripts injection
-
 
 
 
