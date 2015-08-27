@@ -3,7 +3,7 @@
 * link:Prerequisites[*Prerequisites*]
 * *Application Template*
 ** link:Application-Structure[Structure]
-** link:Application-Features[Features]
+** link:Application-Template-Features[Features]
 ** link:Application-Naming[Naming convention]
 ** link:Path-Convention[Path convention]
 * link:Additional-generator[*Additional generators*]
