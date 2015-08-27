@@ -84,8 +84,8 @@ Template allows to configure among other things roots for your source and test s
 
 [options="header"]
 |=======================
-|Option|Default value | yo oasp <<flag>> | Example path
-|Source root     |app     | --src-path | `app/component-1/file.js
+|Option|Default value | yo oasp \<\<flag\>\> | Example path
+|Source root     |app     | --src-path=app | `app/component-1/file.js
 |2    |Item 2     |b
 |3    |Item 3     |c
 |6    |Three items|d
