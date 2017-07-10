@@ -1,3 +1,3 @@
 = Generator OASP
 
-The application template defines an link:Structure[application structure] and provides tools supporting developers, including link:gulp-tasks[gulp tasks] for build & test automation.
+The application template defines an link:Application-Structure[application structure] and provides tools supporting developers, including http://gulpjs.com/[gulp] tasks for build & test automation.
